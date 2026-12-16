@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мурлыка — Контакты</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🐾 Мурлыка</div>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О Кошке</a>
+      <a href="articles.html">Факты и статьи</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="section-title">Контакты</h2>
+
+    <section class="contacts">
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Спасибо! Мяу 🐾');">
+        <label>Имя<input type="text" required></label>
+        <label>Email<input type="email" required></label>
+        <label>Сообщение<textarea rows="5" required></textarea></label>
+        <button type="submit">Отправить</button>
+      </form>
+      <div class="contact-info">
+        <p>📧 hello@murlika.ru</p>
+        <p>📱 +7 (900) 000-00-00</p>
+        <p>🏠 Москва, ул. Кошачья, 1</p>
+        <p>🐾 VK / Telegram: @murlika</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="paws">🐾 🐾 🐾</div>
+    <p>© 2026 «Мурлыка».</p>
+  </footer>
+</body>
+</html>

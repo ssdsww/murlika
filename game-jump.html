@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мурлыка — Кошечка-прыгунья</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game-jump.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🐾 Мурлыка</div>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О Мусе</a>
+      <a href="articles.html">Факты и статьи</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="section-title">Кошечка-прыгунья</h2>
+    <p style="color: var(--muted); margin-bottom: 18px;">
+      Прыгай через препятствия и набирай очки!
+    </p>
+
+    <div class="game-wrap">
+      <div class="game-container" id="gameContainer">
+        <div class="score">Счёт: <span id="score">0</span></div>
+
+        <div class="ground"></div>
+
+        <!-- Белая кошечка с зелёными глазами -->
+        <div class="cat" id="cat">
+          <span class="ear ear-left"></span>
+          <span class="ear ear-right"></span>
+          <span class="eye eye-left"></span>
+          <span class="eye eye-right"></span>
+          <span class="nose"></span>
+          <span class="tail"></span>
+        </div>
+
+        <div class="cactus" id="cactus"></div>
+
+        <div class="game-over" id="gameOver">
+          <p>GAME OVER!</p>
+          <p class="final-score">Ваш счёт: <span id="finalScore">0</span></p>
+          <button id="restartBtn">Начать заново</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Начать игру</button>
+        <p class="hint">Прыжок — <kbd>Space</kbd> или <kbd>↑</kbd></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="paws">🐾 🐾 🐾</div>
+    <p>© 2026 «Мурлыка».</p>
+  </footer>
+
+  <script src="js/game-jump.js"></script>
+</body>
+</html>

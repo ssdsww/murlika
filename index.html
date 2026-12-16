@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мурлыка — Блог о кошке Кошке</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">🐾 Мурлыка</div>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Главная</a>
+      <a href="about.html">О Кошке</a>
+      <a href="articles.html">Факты и статьи</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-photo">
+        <img src="images/main.jpg" alt="Кошка"
+             onerror="this.parentElement.classList.add('img-fallback'); this.remove(); this.parentElement.textContent='🐱';">
+      </div>
+      <div class="hero-text">
+        <h1>Привет, я Кошка! 🐱</h1>
+        <p>Белая кошечка с зелёными глазами. Этот сайт — мой личный блог:
+           фотографии, факты о котятах и две мини-игры обо мне.</p>
+        <div class="hero-badges">
+          <span class="badge">🎂 3 года</span>
+          <span class="badge">💚 Зелёные глаза</span>
+          <span class="badge">🐟 Люблю рыбу</span>
+          <span class="badge">😴 Сплю 16 часов</span>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">Мои лучшие моменты</h2>
+    <section class="slider" id="slider">
+      <div class="slides">
+        <img src="images/slide-1.jpg" alt="Кошка 1" class="slide active"
+             onerror="this.src='https://placecats.com/1200/600?1'">
+        <img src="images/slide-2.jpg" alt="Кошка 2" class="slide"
+             onerror="this.src='https://placecats.com/1200/600?2'">
+        <img src="images/slide-3.jpg" alt="Кошка 3" class="slide"
+             onerror="this.src='https://placecats.com/1200/600?3'">
+        <img src="images/slide-4.jpg" alt="Кошка 4" class="slide"
+             onerror="this.src='https://placecats.com/1200/600?4'">
+      </div>
+      <button class="slider-btn prev" id="prevBtn" aria-label="Назад">‹</button>
+      <button class="slider-btn next" id="nextBtn" aria-label="Вперёд">›</button>
+      <div class="slider-dots" id="dots"></div>
+    </section>
+
+    <h2 class="section-title">Интересные факты о котятах</h2>
+    <section class="facts">
+      <div class="fact"><div class="fact-icon">👀</div><div><h4>Глаза открываются на 7–10 день</h4><p>Котята рождаются слепыми и слышат только к 2 неделям.</p></div></div>
+      <div class="fact"><div class="fact-icon">😴</div><div><h4>Спят почти весь день</h4><p>Котята спят до 20 часов в сутки — растут во сне.</p></div></div>
+      <div class="fact"><div class="fact-icon">🐾</div><div><h4>Уникальный нос</h4><p>Отпечаток носа кошки так же уникален, как отпечаток пальца.</p></div></div>
+      <div class="fact"><div class="fact-icon">💚</div><div><h4>Зелёные глаза</h4><p>Цвет глаз формируется к 2–3 месяцам и может меняться.</p></div></div>
+      <div class="fact"><div class="fact-icon">🎵</div><div><h4>Мурлыканье лечит</h4><p>Частота мурлыканья 25–150 Гц успокаивает и помогает заживлению.</p></div></div>
+      <div class="fact"><div class="fact-icon">🏃</div><div><h4>Скорость до 48 км/ч</h4><p>Взрослые кошки бегают быстрее многих собак.</p></div></div>
+    </section>
+
+    <h2 class="section-title">Поиграть со мной</h2>
+    <section class="cards">
+      <article class="card game-card">
+        <div class="emoji">🐱</div>
+        <h3>Кошечка-прыгунья</h3>
+        <p>Помоги белой кошечке перепрыгивать препятствия и набирать очки.</p>
+        <a href="game-jump.html">Играть</a>
+      </article>
+      <article class="card game-card">
+        <div class="emoji">🐟</div>
+        <h3>Хватайка</h3>
+        <p>Лови рыбок и не дай поймать скелеты!</p>
+        <a href="game-catch.html">Играть</a>
+      </article>
+    </section>
+
+    <h2 class="section-title">Свежие статьи</h2>
+    <section class="cards">
+      <article class="card"><h3>Почему кошки мурлычут</h3><p>Разбираемся, как и зачем коты издают этот уютный звук.</p><a href="articles.html">Читать →</a></article>
+      <article class="card"><h3>10 фактов о кошачьих глазах</h3><p>Почему зрачок становится щёлочкой и отчего глаза светятся в темноте.</p><a href="articles.html">Читать →</a></article>
+      <article class="card"><h3>Уход за белой шерстью</h3><p>Как сохранить белую кошку белоснежной и пушистой.</p><a href="articles.html">Читать →</a></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="paws">🐾 🐾 🐾</div>
+    <p>© 2026 «Мурлыка» — блог о кошке Кошке.</p>
+  </footer>
+
+  <script src="js/slider.js"></script>
+</body>
+</html>

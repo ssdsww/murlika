@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мурлыка — Хватайка</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game-catch.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🐾 Мурлыка</div>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О Мусе</a>
+      <a href="articles.html">Факты и статьи</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="section-title">Хватайка</h2>
+    <p style="color: var(--muted); margin-bottom: 18px;">
+      Лови рыбок 🐟 и не ловись на скелеты 🦴!
+    </p>
+
+    <div class="game-wrap">
+      <div class="catch-container" id="catchContainer">
+        <div class="hud">
+          <span>Счёт: <b id="score">0</b></span>
+          <span>Жизни: <b id="lives">❤️❤️❤️</b></span>
+        </div>
+
+        <div class="catcher" id="catcher">
+          <span class="c-ear c-ear-left"></span>
+          <span class="c-ear c-ear-right"></span>
+          <span class="c-eye c-eye-left"></span>
+          <span class="c-eye c-eye-right"></span>
+          <span class="c-nose"></span>
+        </div>
+
+        <div class="game-over" id="gameOver">
+          <p>GAME OVER!</p>
+          <p class="final-score">Рыбок поймано: <span id="finalScore">0</span></p>
+          <button id="restartBtn">Начать заново</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Начать игру</button>
+        <p class="hint">Управление: <kbd>←</kbd> <kbd>→</kbd> или мышь</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="paws">🐾 🐾 🐾</div>
+    <p>© 2026 «Мурлыка».</p>
+  </footer>
+
+  <script src="js/game-catch.js"></script>
+</body>
+</html>

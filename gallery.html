@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мурлыка — Галерея</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🐾 Мурлыка</div>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О Кошке</a>
+      <a href="articles.html">Факты и статьи</a>
+      <a href="gallery.html" class="active">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="section-title">Галерея Кошки</h2>
+    <p style="color: var(--muted); margin-bottom: 22px;">
+      Наведи курсор — фото увеличится. Нажми — откроется на весь экран.
+    </p>
+
+    <section class="gallery" id="gallery">
+      <div class="gallery-item"><img src="images/gallery-1.jpg" alt="Кошка 1" data-full="images/gallery-1.jpg" onerror="this.src='https://placecats.com/500/375?1'"></div>
+      <div class="gallery-item"><img src="images/gallery-2.jpg" alt="Кошка 2" data-full="images/gallery-2.jpg" onerror="this.src='https://placecats.com/500/375?2'"></div>
+      <div class="gallery-item"><img src="images/gallery-3.jpg" alt="Кошка 3" data-full="images/gallery-3.jpg" onerror="this.src='https://placecats.com/500/375?3'"></div>
+      <div class="gallery-item"><img src="images/gallery-4.jpg" alt="Кошка 4" data-full="images/gallery-4.jpg" onerror="this.src='https://placecats.com/500/375?4'"></div>
+      <div class="gallery-item"><img src="images/gallery-5.jpg" alt="Кошка 5" data-full="images/gallery-5.jpg" onerror="this.src='https://placecats.com/500/375?5'"></div>
+      <div class="gallery-item"><img src="images/gallery-6.jpg" alt="Кошка 6" data-full="images/gallery-6.jpg" onerror="this.src='https://placecats.com/500/375?6'"></div>
+      <div class="gallery-item"><img src="images/gallery-7.jpg" alt="Кошка 7" data-full="images/gallery-7.jpg" onerror="this.src='https://placecats.com/500/375?7'"></div>
+      <div class="gallery-item"><img src="images/gallery-8.jpg" alt="Кошка 8" data-full="images/gallery-8.jpg" onerror="this.src='https://placecats.com/500/375?8'"></div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">×</button>
+    <img src="" alt="Увеличенное фото" id="lightboxImg">
+  </div>
+
+  <footer class="site-footer">
+    <div class="paws">🐾 🐾 🐾</div>
+    <p>© 2026 «Мурлыка».</p>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
